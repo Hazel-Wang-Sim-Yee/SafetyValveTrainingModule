@@ -1,0 +1,40 @@
+fileFormatVersion: 2
+guid: 43761ec4fe878574e9dd4025f4025459
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Models\Tools\hammer\scene.bin
+    assetPath: Assets\Models\Tools\hammer\scene.bin
+  - type: 1
+    originalUri: Assets\Models\Tools\hammer\textures\DefaultMaterial_baseColor.jpeg
+    assetPath: Assets\Models\Tools\hammer\textures\DefaultMaterial_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Models\Tools\hammer\textures\DefaultMaterial_metallicRoughness.png
+    assetPath: Assets\Models\Tools\hammer\textures\DefaultMaterial_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Tools\hammer\textures\DefaultMaterial_normal.jpeg
+    assetPath: Assets\Models\Tools\hammer\textures\DefaultMaterial_normal.jpeg
+  reportItems: []
